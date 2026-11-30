@@ -45,3 +45,16 @@
   - [下载 PDF](output/v11-physics.pdf ':ignore')
 
 - [系列说明](#/SERIES)
+
+- **下载**
+  - [入门篇 PDF](https://ai-crystal.github.io/Rendering-Technique/output/v1-beginner.pdf)
+  - [专题一 PDF](https://ai-crystal.github.io/Rendering-Technique/output/v2-cloth.pdf)
+  - [专题二 PDF](https://ai-crystal.github.io/Rendering-Technique/output/v3-hair.pdf)
+  - [专题三 PDF](https://ai-crystal.github.io/Rendering-Technique/output/v4-sss.pdf)
+  - [专题四 PDF](https://ai-crystal.github.io/Rendering-Technique/output/v5-spectral.pdf)
+  - [专题五 PDF](https://ai-crystal.github.io/Rendering-Technique/output/v6-aniso-metal.pdf)
+  - [专题六 PDF](https://ai-crystal.github.io/Rendering-Technique/output/v7-voxel.pdf)
+  - [专题七 PDF](https://ai-crystal.github.io/Rendering-Technique/output/v8-wave-optics.pdf)
+  - [专题八 PDF](https://ai-crystal.github.io/Rendering-Technique/output/v9-reservoir.pdf)
+  - [专题九 PDF](https://ai-crystal.github.io/Rendering-Technique/output/v10-sdf.pdf)
+  - [基础篇 PDF](https://ai-crystal.github.io/Rendering-Technique/output/v11-physics.pdf)
