@@ -21,12 +21,12 @@
 
 | 符号 | 含义 | 单位 |
 | --- | --- | --- |
-| $L$ | 辐亮度 | $\mathrm{W\,mm^{-2}\,sr^{-1}}$ |
+| $L$ | 辐亮度 | $\mathrm{W\thinspace{}mm^{-2}\thinspace{}sr^{-1}}$ |
 | $\Phi$ | 辐射通量 | W |
-| $E,M$ | 辐照度、出射度 | $\mathrm{W\,mm^{-2}}$ |
-| $\phi$ | 光通量密度（fluence rate） | $\mathrm{W\,mm^{-2}}$ |
-| $\mathbf{E}$ | 通量矢量 | $\mathrm{W\,mm^{-2}}$ |
-| $S$ | BSSRDF | $\mathrm{mm^{-2}\,sr^{-1}}$ |
+| $E,M$ | 辐照度、出射度 | $\mathrm{W\thinspace{}mm^{-2}}$ |
+| $\phi$ | 光通量密度（fluence rate） | $\mathrm{W\thinspace{}mm^{-2}}$ |
+| $\mathbf{E}$ | 通量矢量 | $\mathrm{W\thinspace{}mm^{-2}}$ |
+| $S$ | BSSRDF | $\mathrm{mm^{-2}\thinspace{}sr^{-1}}$ |
 | $f_r$ | BRDF | $\mathrm{sr^{-1}}$ |
 
 ## A.3 介质参数

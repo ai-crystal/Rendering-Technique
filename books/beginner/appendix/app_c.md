@@ -19,7 +19,7 @@
 | $f_r$ | BRDF | $\mathrm{sr^{-1}}$ |
 | $f_t$ | BTDF | $\mathrm{sr^{-1}}$ |
 | $f_s$ | BSDF，等于 $f_r+f_t$ | $\mathrm{sr^{-1}}$ |
-| $S$ | BSSRDF | $\mathrm{m^{-2}\,sr^{-1}}$ |
+| $S$ | BSSRDF | $\mathrm{m^{-2}\thinspace{}sr^{-1}}$ |
 | $D$ | 法线分布函数 | $\mathrm{sr^{-1}}$ |
 | $G$ | 遮蔽-阴影函数 | 无量纲 |
 | $F$ | Fresnel 反射率 | 无量纲 |

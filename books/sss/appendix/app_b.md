@@ -24,7 +24,7 @@ $$\cos\theta=\frac{1}{2g}\left[1+g^2-\left(\frac{1-g^2}{1-g+2gu}\right)^2\right]
 
 辐射传输方程：
 
-$$\omega\cdot\nabla L=-\sigma_tL+\sigma_s\int_{4\pi}p(\omega'\cdot\omega)L\,d\omega' . \tag{B.6}$$
+$$\omega\cdot\nabla L=-\sigma_tL+\sigma_s\int_{4\pi}p(\omega'\cdot\omega)L\thinspace{}d\omega' . \tag{B.6}$$
 
 P1 近似与两个矩方程：
 
@@ -46,7 +46,7 @@ $$\phi(\rho)=\frac{P}{2\pi D}K_0(\mu_{\text{eff}}\rho) . \tag{B.11}$$
 
 ## B.3 边界
 
-$$F_{dr}=2\int_0^{\pi/2}F(\theta)\cos\theta\sin\theta\,d\theta , \tag{B.12}$$
+$$F_{dr}=2\int_0^{\pi/2}F(\theta)\cos\theta\sin\theta\thinspace{}d\theta , \tag{B.12}$$
 
 $$A=\frac{1+F_{dr}}{1-F_{dr}},\qquad z_b=2AD , \tag{B.13}$$
 
@@ -54,7 +54,7 @@ $$\varphi=2AD\frac{\partial\varphi}{\partial n}\quad\Longleftrightarrow\quad\var
 
 $F_{dr}$ 的多项式拟合（Egan 等，1973）：
 
-$$F_{dr}\approx\begin{cases}-0.4399+0.7099\eta^{-1}-0.3319\eta^{-2}+0.0636\eta^{-3}, & \eta<1\\ -1.4399\eta^{-2}+0.7099\eta^{-1}+0.6681+0.0636\eta, & \eta>1\end{cases} \tag{B.15}$$
+$$F_{dr}\approx\begin{cases}-0.4399+0.7099\eta^{-1}-0.3319\eta^{-2}+0.0636\eta^{-3}, & \eta<1\cr -1.4399\eta^{-2}+0.7099\eta^{-1}+0.6681+0.0636\eta, & \eta>1\end{cases} \tag{B.15}$$
 
 ## B.4 偶极子
 
@@ -72,19 +72,19 @@ $$z_{r,i}=2i(L+2z_b)+z_r,\qquad z_{v,i}=2i(L+2z_b)-z_r-2z_b .$$
 
 可分离形式：
 
-$$S_d=\frac{1}{\pi}F_t(\omega_i)\,R_d(r)\,F_t(\omega_o) . \tag{B.18}$$
+$$S_d=\frac{1}{\pi}F_t(\omega_i)\thinspace{}R_d(r)\thinspace{}F_t(\omega_o) . \tag{B.18}$$
 
 单次散射的光程（正弦定理）：
 
-$$s_i+s_o=r\,\frac{\sin\theta_i+\sin\theta_o}{\sin(\theta_i+\theta_o)} . \tag{B.19}$$
+$$s_i+s_o=r\thinspace{}\frac{\sin\theta_i+\sin\theta_o}{\sin(\theta_i+\theta_o)} . \tag{B.19}$$
 
 单次散射的总反射率（各向同性相函数）：
 
-$$R_{\text{ss}}=0.153\,\alpha . \tag{B.20}$$
+$$R_{\text{ss}}=0.153\thinspace{}\alpha . \tag{B.20}$$
 
 归一化剖面：
 
-$$\tilde R(r)=A\,\frac{e^{-r/d}+e^{-r/(3d)}}{8\pi d\,r} . \tag{B.21}$$
+$$\tilde R(r)=A\thinspace{}\frac{e^{-r/d}+e^{-r/(3d)}}{8\pi d\thinspace{}r} . \tag{B.21}$$
 
 ## B.6 采样
 

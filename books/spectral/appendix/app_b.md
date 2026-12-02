@@ -20,23 +20,23 @@
 
 线性 sRGB 到 XYZ（D65，IEC 61966-2-1）：
 
-$$\begin{pmatrix}X\\Y\\Z\end{pmatrix}=
+$$\begin{pmatrix}X\cr Y\cr Z\end{pmatrix}=
 \begin{pmatrix}
-0.4124 & 0.3576 & 0.1805\\
-0.2126 & 0.7152 & 0.0722\\
+0.4124 & 0.3576 & 0.1805\cr 
+0.2126 & 0.7152 & 0.0722\cr 
 0.0193 & 0.1192 & 0.9505
 \end{pmatrix}
-\begin{pmatrix}R\\G\\B\end{pmatrix}$$
+\begin{pmatrix}R\cr G\cr B\end{pmatrix}$$
 
 XYZ 到线性 sRGB：
 
-$$\begin{pmatrix}R\\G\\B\end{pmatrix}=
+$$\begin{pmatrix}R\cr G\cr B\end{pmatrix}=
 \begin{pmatrix}
-3.2406 & -1.5372 & -0.4986\\
--0.9689 & 1.8758 & 0.0415\\
+3.2406 & -1.5372 & -0.4986\cr 
+-0.9689 & 1.8758 & 0.0415\cr 
 0.0557 & -0.2040 & 1.0570
 \end{pmatrix}
-\begin{pmatrix}X\\Y\\Z\end{pmatrix}$$
+\begin{pmatrix}X\cr Y\cr Z\end{pmatrix}$$
 
 原色色度 R(0.640,0.330)、G(0.300,0.600)、B(0.150,0.060)，白点 D65 (0.3127,0.3290)，白点 XYZ $(0.95047,1.00000,1.08883)$。
 
@@ -44,13 +44,13 @@ sRGB 传递函数：$v\le0.0031308$ 时 $12.92v$，否则 $1.055v^{1/2.4}-0.055$
 
 ## B.3 CIE 1931 RGB 到 XYZ
 
-$$\begin{pmatrix}X\\Y\\Z\end{pmatrix}=
+$$\begin{pmatrix}X\cr Y\cr Z\end{pmatrix}=
 \begin{pmatrix}
-2.7689 & 1.7517 & 1.1302\\
-1.0000 & 4.5907 & 0.0601\\
+2.7689 & 1.7517 & 1.1302\cr 
+1.0000 & 4.5907 & 0.0601\cr 
 0.0000 & 0.0565 & 5.5943
 \end{pmatrix}
-\begin{pmatrix}R\\G\\B\end{pmatrix}$$
+\begin{pmatrix}R\cr G\cr B\end{pmatrix}$$
 
 原色取 700 nm、546.1 nm、435.8 nm。
 
@@ -82,11 +82,11 @@ $n^2(\lambda)=1+\sum_{i=1}^{3}B_i\lambda^2/(\lambda^2-C_i)$，$\lambda$ 以微�
 
 ## B.6 常用公式
 
-辐照度与辐亮度的关系：$E=\int_{H^2}L_i\cos\theta_i\,d\omega_i$。
+辐照度与辐亮度的关系：$E=\int_{H^2}L_i\cos\theta_i\thinspace{}d\omega_i$。
 
-渲染方程：$L_o=L_e+\int_{H^2}f_rL_i\cos\theta_i\,d\omega_i$。
+渲染方程：$L_o=L_e+\int_{H^2}f_rL_i\cos\theta_i\thinspace{}d\omega_i$。
 
-BSDF 的能量守恒：$\int_{H^2}f_r(\omega_i,\omega_o,\lambda)\cos\theta_o\,d\omega_o\le1$。
+BSDF 的能量守恒：$\int_{H^2}f_r(\omega_i,\omega_o,\lambda)\cos\theta_o\thinspace{}d\omega_o\le1$。
 
 Beer–Lambert：$T_r(\lambda)=\exp(-\sigma_t(\lambda)d)$。
 

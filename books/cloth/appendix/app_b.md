@@ -37,12 +37,12 @@ $F_0$ 由 $((n-1)/(n+1))^2$ 算出，可以直接用这个式子验证。
 | 涤纶长丝 | 5 到 8 | 0.9 | 0.35 | 6 |
 | 天鹅绒 | 15 到 25 | 0.4 | 0.85 | 3 |
 
-换算是 $\alpha_{\mathrm{GGX}}\approx\sqrt{2}\,\sigma$，$s$ 的上限是 $1-R_{\mathrm{base}}$。
+换算是 $\alpha_{\mathrm{GGX}}\approx\sqrt{2}\thinspace{}\sigma$，$s$ 的上限是 $1-R_{\mathrm{base}}$。
 
 ## B.4 常见换算
 
 - 特数与英制支数：$\mathrm{tex}=590.5/N_e$（棉）
-- 纱线直径：$d_y=2\sqrt{\mathrm{tex}\times10^{-6}/(\pi\rho\mu)}$，棉的 $\rho=1.52\,\mathrm{g/cm^3}$，$\mu$ 取 0.5 到 0.7
+- 纱线直径：$d_y=2\sqrt{\mathrm{tex}\times10^{-6}/(\pi\rho\mu)}$，棉的 $\rho=1.52\thinspace{}\mathrm{g/cm^3}$，$\mu$ 取 0.5 到 0.7
 - 捻角：$\tan\beta=2\pi r_y T$
 - 覆盖系数：$c=d_y/p_t$，总覆盖率 $C=c_w+c_f-c_wc_f$
 - Kubelka–Munk：$R_\infty=1+K/S-\sqrt{(K/S)^2+2K/S}$

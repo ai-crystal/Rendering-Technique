@@ -35,7 +35,7 @@
 
 有效系数按褐黑比例插值：
 
-$$\sigma_a=\left[(1-r)\,\sigma_{\text{eum}}+r\,\sigma_{\text{pheo}}\right]c , \tag{B.1}$$
+$$\sigma_a=\left[(1-r)\thinspace{}\sigma_{\text{eum}}+r\thinspace{}\sigma_{\text{pheo}}\right]c , \tag{B.1}$$
 
 $r$ 是褐黑比例，$c$ 是浓度。
 

@@ -42,12 +42,12 @@ $$R=\frac{r_{01}^{2}+r_{12}^{2}+2r_{01}r_{12}\cos\delta}{1+r_{01}^{2}r_{12}^{2}+
 
 多层膜特征矩阵：
 
-$$M_j=\begin{bmatrix}\cos\varphi_j & -\dfrac{i}{\eta_j}\sin\varphi_j\\[6pt]
+$$M_j=\begin{bmatrix}\cos\varphi_j & -\dfrac{i}{\eta_j}\sin\varphi_j\cr 
 -i\eta_j\sin\varphi_j & \cos\varphi_j\end{bmatrix},\qquad
-\begin{bmatrix}B\\C\end{bmatrix}=\left(\prod_j M_j\right)\begin{bmatrix}1\\ \eta_s\end{bmatrix}. \tag{A.2}$$
+\begin{bmatrix}B\cr C\end{bmatrix}=\left(\prod_j M_j\right)\begin{bmatrix}1\cr \eta_s\end{bmatrix}. \tag{A.2}$$
 
 $$r=\frac{\eta_0B-C}{\eta_0B+C},\qquad
-T=\frac{4\,\mathrm{Re}(\eta_0)\mathrm{Re}(\eta_s)}{|\eta_0B+C|^{2}} . \tag{A.3}$$
+T=\frac{4\thinspace{}\mathrm{Re}(\eta_0)\mathrm{Re}(\eta_s)}{|\eta_0B+C|^{2}} . \tag{A.3}$$
 
 光栅方程：$d(\sin\theta_i+\sin\theta_m)=m\lambda$。
 
@@ -64,15 +64,15 @@ $$g=\left(\frac{4\pi\sigma_h\cos\theta_i}{\lambda}\right)^{2},\qquad
 Fresnel 界面的 Mueller 矩阵：
 
 $$M_F=\frac{1}{2}\begin{bmatrix}
-R_p+R_s & R_p-R_s & 0 & 0\\
-R_p-R_s & R_p+R_s & 0 & 0\\
-0 & 0 & 2u & -2v\\
+R_p+R_s & R_p-R_s & 0 & 0\cr 
+R_p-R_s & R_p+R_s & 0 & 0\cr 
+0 & 0 & 2u & -2v\cr 
 0 & 0 & 2v & 2u
 \end{bmatrix},\qquad u+iv=r_pr_s^{*} . \tag{A.5}$$
 
 Stokes 空间的旋转：
 
-$$R(\phi)=\begin{bmatrix}1&0&0&0\\0&\cos2\phi&-\sin2\phi&0\\0&\sin2\phi&\cos2\phi&0\\0&0&0&1\end{bmatrix}. \tag{A.6}$$
+$$R(\phi)=\begin{bmatrix}1&0&0&0\cr cr 0&\cos2\phi&-\sin2\phi&0\cr cr 0&\sin2\phi&\cos2\phi&0\cr cr 0&0&0&1\end{bmatrix}. \tag{A.6}$$
 
 单界面相位差（全反射）：
 

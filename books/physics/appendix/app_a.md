@@ -8,7 +8,7 @@
 
 在直角坐标系里把一个矢量写成分量：
 
-$$\mathbf{A}=A_x\,\hat{\mathbf{x}}+A_y\,\hat{\mathbf{y}}+A_z\,\hat{\mathbf{z}} . \tag{A.1}$$
+$$\mathbf{A}=A_x\thinspace{}\hat{\mathbf{x}}+A_y\thinspace{}\hat{\mathbf{y}}+A_z\thinspace{}\hat{\mathbf{z}} . \tag{A.1}$$
 
 $\hat{\mathbf{x}}$、$\hat{\mathbf{y}}$、$\hat{\mathbf{z}}$ 是三个互相垂直的单位矢量，长度为一。上式读作"沿 $x$ 方向走 $A_x$，沿 $y$ 方向走 $A_y$，沿 $z$ 方向走 $A_z$"，三者合成就是 $\mathbf{A}$。矢量相加就是分量相加：
 
@@ -34,7 +34,7 @@ $$\mathbf{A}\times\mathbf{B}=(A_yB_z-A_zB_y)\hat{\mathbf{x}}+(A_zB_x-A_xB_z)\hat
 
 这个式子不好记，用行列式写：
 
-$$\mathbf{A}\times\mathbf{B}=\begin{vmatrix}\hat{\mathbf{x}}&\hat{\mathbf{y}}&\hat{\mathbf{z}}\\ A_x&A_y&A_z\\ B_x&B_y&B_z\end{vmatrix} . \tag{A.5}$$
+$$\mathbf{A}\times\mathbf{B}=\begin{vmatrix}\hat{\mathbf{x}}&\hat{\mathbf{y}}&\hat{\mathbf{z}}\cr A_x&A_y&A_z\cr B_x&B_y&B_z\end{vmatrix} . \tag{A.5}$$
 
 按第一行展开，每一项是"单位矢量乘以剩下两行两列构成的行列式"，中间那一项要变号。大小是
 
@@ -62,7 +62,7 @@ $$\frac{d}{dt}e^{at}=ae^{at},\qquad \frac{d}{dt}\ln t=\frac{1}{t} . \tag{A.9}$$
 
 $$\frac{dy}{dt}=\frac{dy}{du}\frac{du}{dt} . \tag{A.10}$$
 
-第二章算加速度时用的就是这一条：$a=dv/dt=(dv/dx)(dx/dt)=v\,dv/dx$。乘积的导数是
+第二章算加速度时用的就是这一条：$a=dv/dt=(dv/dx)(dx/dt)=v\thinspace{}dv/dx$。乘积的导数是
 
 $$\frac{d}{dt}(fg)=f\frac{dg}{dt}+g\frac{df}{dt} . \tag{A.11}$$
 
@@ -72,31 +72,31 @@ $$\frac{d}{dt}(fg)=f\frac{dg}{dt}+g\frac{df}{dt} . \tag{A.11}$$
 
 积分是求和的极限。把区间 $[a,b]$ 切成 $n$ 小段，每段长 $\Delta x$，在第 $i$ 段里取一点 $x_i$，算 $f(x_i)\Delta x$，再全部加起来：
 
-$$\int_a^b f(x)\,dx=\lim_{n\to\infty}\sum_{i=1}^{n}f(x_i)\Delta x . \tag{A.12}$$
+$$\int_a^b f(x)\thinspace{}dx=\lim_{n\to\infty}\sum_{i=1}^{n}f(x_i)\Delta x . \tag{A.12}$$
 
 几何上这是曲线 $y=f(x)$ 与 $x$ 轴之间、从 $a$ 到 $b$ 的面积，在 $x$ 轴下方的部分算负。
 
 积分与导数互为逆运算，这是微积分基本定理：
 
-$$\int_a^b\frac{df}{dx}\,dx=f(b)-f(a) . \tag{A.13}$$
+$$\int_a^b\frac{df}{dx}\thinspace{}dx=f(b)-f(a) . \tag{A.13}$$
 
 第二章从加速度求速度、从速度求位移，第四章从力求功，用的都是这一条。
 
 常用的不定积分：
 
-$$\int t^n\,dt=\frac{t^{n+1}}{n+1}\ (n\neq-1),\qquad \int\frac{dt}{t}=\ln t , \tag{A.14}$$
+$$\int t^n\thinspace{}dt=\frac{t^{n+1}}{n+1}\ (n\neq-1),\qquad \int\frac{dt}{t}=\ln t , \tag{A.14}$$
 
-$$\int e^{at}dt=\frac{1}{a}e^{at},\qquad \int\sin\omega t\,dt=-\frac{1}{\omega}\cos\omega t,\qquad \int\cos\omega t\,dt=\frac{1}{\omega}\sin\omega t . \tag{A.15}$$
+$$\int e^{at}dt=\frac{1}{a}e^{at},\qquad \int\sin\omega t\thinspace{}dt=-\frac{1}{\omega}\cos\omega t,\qquad \int\cos\omega t\thinspace{}dt=\frac{1}{\omega}\sin\omega t . \tag{A.15}$$
 
 换元法把积分变成查表能查的形式。设 $u=g(x)$，$du=g'(x)dx$，则
 
-$$\int f(g(x))g'(x)\,dx=\int f(u)\,du . \tag{A.16}$$
+$$\int f(g(x))g'(x)\thinspace{}dx=\int f(u)\thinspace{}du . \tag{A.16}$$
 
 第十五章算直导线的磁场时用了三角换元，第七、八章算电势时用了 $u=r$ 这种最简单的换元。
 
 分部积分由乘积求导公式移项得到：
 
-$$\int u\,dv=uv-\int v\,du . \tag{A.17}$$
+$$\int u\thinspace{}dv=uv-\int v\thinspace{}du . \tag{A.17}$$
 
 ## A.4 几个常用的定积分
 
@@ -106,7 +106,7 @@ $$\int_0^{\infty}\frac{dx}{(x^2+a^2)^{3/2}}=\frac{1}{a^2},\qquad \int_{-\infty}^
 
 $$\int\frac{dx}{(x^2+a^2)^{3/2}}=\frac{x}{a^2\sqrt{x^2+a^2}} , \tag{A.19}$$
 
-$$\int_0^{\pi}\sin\theta\,d\theta=2,\qquad \int_0^{2\pi}d\phi=2\pi , \tag{A.20}$$
+$$\int_0^{\pi}\sin\theta\thinspace{}d\theta=2,\qquad \int_0^{2\pi}d\phi=2\pi , \tag{A.20}$$
 
 $$\int_0^{\infty}e^{-ax}dx=\frac{1}{a}\ (a>0),\qquad \int_0^{\infty}xe^{-ax}dx=\frac{1}{a^2} . \tag{A.21}$$
 
@@ -120,15 +120,15 @@ $$x=r\sin\theta\cos\phi,\qquad y=r\sin\theta\sin\phi,\qquad z=r\cos\theta . \tag
 
 球面上的面积元是
 
-$$dS=r^2\sin\theta\,d\theta\,d\phi . \tag{A.23}$$
+$$dS=r^2\sin\theta\thinspace{}d\theta\thinspace{}d\phi . \tag{A.23}$$
 
 除以 $r^2$ 得到立体角元
 
-$$d\Omega=\sin\theta\,d\theta\,d\phi . \tag{A.24}$$
+$$d\Omega=\sin\theta\thinspace{}d\theta\thinspace{}d\phi . \tag{A.24}$$
 
 整个球面的立体角是 $4\pi$，半个球面是 $2\pi$。立体角的单位是球面度，记作 sr，它是个纯数，量纲为一。
 
-柱坐标用 $(r,\phi,z)$，$r$ 是到 $z$ 轴的距离。柱面的面积元是 $r\,d\phi\,dz$，柱体的体积元是 $r\,dr\,d\phi\,dz$。
+柱坐标用 $(r,\phi,z)$，$r$ 是到 $z$ 轴的距离。柱面的面积元是 $r\thinspace{}d\phi\thinspace{}dz$，柱体的体积元是 $r\thinspace{}dr\thinspace{}d\phi\thinspace{}dz$。
 
 ## A.6 泰勒展开与近似
 
